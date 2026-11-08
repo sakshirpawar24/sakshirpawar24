@@ -19,7 +19,7 @@ I am an AI & ML graduate passionate about **Data Analytics, Business Intelligenc
 <p align="left">
 <a href="https://www.linkedin.com/in/sakshipawar0407/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:sakshipawar24@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
-<a href="https://sakshipawar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome" /></a>
+<a href="https://sakshirpawar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome" /></a>
 <a href="https://github.com/sakshirpawar24"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" /></a>
 </p>
 
